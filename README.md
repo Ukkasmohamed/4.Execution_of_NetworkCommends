@@ -28,5 +28,12 @@ This commands includes
 
 ## Output
 
+<img width="1920" height="1080" alt="Screenshot (156)" src="https://github.com/user-attachments/assets/d4064f56-3fa1-4c94-b726-72f240809f63" />
+<img width="1920" height="1080" alt="Screenshot (155)" src="https://github.com/user-attachments/assets/f57db12d-dbec-4951-912b-0a904117cb2b" />
+<img width="1920" height="1080" alt="Screenshot (154)" src="https://github.com/user-attachments/assets/37796a34-bc94-4066-85d7-37a9d309bd41" />
+<img width="1920" height="1080" alt="Screenshot (153)" src="https://github.com/user-attachments/assets/4044bdb2-efea-44dc-a332-b249cc45ff6a" />
+<img width="1920" height="1080" alt="Screenshot (152)" src="https://github.com/user-attachments/assets/1db9fb20-94ed-4ee6-a319-c463c6e7c4d7" />
+<img width="1920" height="1080" alt="Screenshot (151)" src="https://github.com/user-attachments/assets/b80d78c3-3c26-43f0-8701-002ee46b6764" />
+
 ## Result
 Thus Execution of Network commands Performed 
